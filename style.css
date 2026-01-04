@@ -1,0 +1,115 @@
+:root {
+    --gold-500: hsl(31, 77%, 52%);
+    --cyan-800: hsl(184, 100%, 22%);
+    --green-950: hsl(179, 100%, 13%);
+    --trans-white: hsla(0, 0%, 100%, 0.75);
+    --gray-100: hsl(0, 0%, 95%);
+}
+
+html {
+    font-size: 10px;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    font-family: 'lexend deca', sans-serif;
+    font-size: 1.5rem;
+    color: var(--trans-white);
+    background-color: var(--gray-100);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* 
+* {
+    border: 1px solid red;
+} */
+
+
+
+.container {
+    display: flex;
+    flex-direction: column;
+    margin: 2rem;
+    border-radius: 1rem;
+    overflow: hidden;
+    height: fit-content;
+}
+
+
+.card {
+    flex: 1;
+    padding: 4rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.icon-car {
+    width: 6rem;
+    height: auto;
+}
+
+.name {
+    font-family: 'big shoulders', sans-serif;
+    color: var(--gray-100);
+}
+
+.paragraph {
+    line-height: 2.5rem;
+}
+
+.btn {
+    background-color: var(--gray-100);
+    border-radius: 3rem;
+    padding: 1.2rem;
+    margin-top: auto;
+    max-width: 12rem;
+    border: none;
+    color: black;
+    border: 1px solid var(--gray-100);
+    transition: background-color .3s ease;
+}
+
+.card:nth-child(1) {
+    background-color: var(--gold-500);
+}
+
+.card:nth-child(1) .btn {
+    color: var(--gold-500);
+}
+
+.card:nth-child(2) {
+    background-color: var(--cyan-800);
+}
+
+.card:nth-child(2) .btn {
+    color: var(--cyan-800);
+}
+
+
+.card:nth-child(3) {
+    background-color: var(--green-950);
+}
+
+.card:nth-child(3) .btn {
+    color: var(--green-950);
+}
+
+
+.card .btn:hover {
+    cursor: pointer;
+    color: var(--gray-100);
+    background-color: rgba(0, 0, 0, 0)
+}
+
+@media screen and (min-width: 480px) {
+    .container {
+        flex-direction: row;
+        min-height: 50rem;
+        max-width: 80rem;
+    }
+
+
+}
